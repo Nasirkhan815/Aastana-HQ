@@ -1,0 +1,18 @@
+{
+  "name": "Auth",
+  "version": "1.0.0",
+  "description": "Enterprise Identity Platform handling authentication, route protection, and sessions.",
+  "status": "active",
+  "author": "Aastana HQ Core Team",
+  "dependencies": [
+    "@supabase/ssr",
+    "next",
+    "react-hook-form",
+    "zod"
+  ],
+  "exports": [
+    "actions",
+    "components",
+    "lib"
+  ]
+}
